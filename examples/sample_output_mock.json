@@ -1,0 +1,92 @@
+[
+  {
+    "input": "The app crashes every time I try to upload a photo. I've lost two hours of work today.",
+    "result": {
+      "ok": true,
+      "sentiment": "negative",
+      "category": "bug",
+      "urgency": "high",
+      "summary": "The app crashes every time I try to upload a photo. I've lost two hours of work ",
+      "suggested_reply": "Thanks for your feedback - our team will review it shortly.",
+      "language": "en",
+      "confidence": 0.75,
+      "needs_human_review": false,
+      "review_reasons": [],
+      "source": "mock",
+      "attempts": 0,
+      "pii_redacted": 0
+    }
+  },
+  {
+    "input": "I was charged twice for my monthly subscription and need a refund please.",
+    "result": {
+      "ok": true,
+      "sentiment": "negative",
+      "category": "billing",
+      "urgency": "medium",
+      "summary": "I was charged twice for my monthly subscription and need a refund please.",
+      "suggested_reply": "Thanks for your feedback - our team will review it shortly.",
+      "language": "en",
+      "confidence": 0.75,
+      "needs_human_review": false,
+      "review_reasons": [],
+      "source": "mock",
+      "attempts": 0,
+      "pii_redacted": 0
+    }
+  },
+  {
+    "input": "Would be great if you could add a dark mode to the dashboard.",
+    "result": {
+      "ok": true,
+      "sentiment": "neutral",
+      "category": "feature_request",
+      "urgency": "low",
+      "summary": "Would be great if you could add a dark mode to the dashboard.",
+      "suggested_reply": "Thanks for your feedback - our team will review it shortly.",
+      "language": "en",
+      "confidence": 0.7,
+      "needs_human_review": false,
+      "review_reasons": [],
+      "source": "mock",
+      "attempts": 0,
+      "pii_redacted": 0
+    }
+  },
+  {
+    "input": "Love the new update, the search is so much faster now. Thank you!",
+    "result": {
+      "ok": true,
+      "sentiment": "positive",
+      "category": "praise",
+      "urgency": "low",
+      "summary": "Love the new update, the search is so much faster now. Thank you!",
+      "suggested_reply": "Thanks for your feedback - our team will review it shortly.",
+      "language": "en",
+      "confidence": 0.7,
+      "needs_human_review": false,
+      "review_reasons": [],
+      "source": "mock",
+      "attempts": 0,
+      "pii_redacted": 0
+    }
+  },
+  {
+    "input": "How do I change the email address linked to my account?",
+    "result": {
+      "ok": true,
+      "sentiment": "neutral",
+      "category": "support",
+      "urgency": "low",
+      "summary": "How do I change the email address linked to my account?",
+      "suggested_reply": "Thanks for your feedback - our team will review it shortly.",
+      "language": "en",
+      "confidence": 0.65,
+      "needs_human_review": false,
+      "review_reasons": [],
+      "source": "mock",
+      "attempts": 0,
+      "pii_redacted": 0
+    }
+  }
+]
